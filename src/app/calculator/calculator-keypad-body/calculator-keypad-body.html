@@ -1,0 +1,30 @@
+@for(option of optionsUtility(); track option){
+    @if(option.button === "AC"){
+        <button appDigit [isKeyUtility]="true" (click)="onCleanAll()">{{option.button}}</button>
+    }@else if(option.button === "C"){
+        <button appDigit [isKeyUtility]="true" (click)="onCleanOne()">{{option.button}}</button>
+    }
+    @else{
+        <button appDigit [isKeyUtility]="true" (click)="onChangeSinal()">{{option.button}}</button>
+    }
+}
+<button appDigit [isKeyOperator]="true" (click)="onClick('/')">÷</button>
+
+@for(num of [7, 8, 9 ]; track num){
+    <button appDigit (click)="onClick(num)">{{num}}</button>
+}
+<button appDigit [isKeyOperator]="true" (click)="onClick('*')">×</button>
+
+@for(num of [4, 5, 6] ; track num){
+    <button appDigit (click)="onClick(num)">{{num}}</button>
+}
+<button appDigit [isKeyOperator]="true" (click)="onClick('-')">−</button>
+
+@for(num of [1, 2, 3]; track num){
+    <button appDigit (click)="onClick(num)">{{num}}</button>
+}
+<button appDigit [isKeyOperator]="true" (click)="onClick('+')">+</button>
+
+<button appDigit [isKeyZero]="true" (click)="onClick('0')">0</button>
+<button appDigit (click)="onClick('.')">.</button>
+<button appDigit [isKeyEquals]="true" (click)="onCalculate()">=</button>

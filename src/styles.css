@@ -1,0 +1,29 @@
+:root {
+  color-scheme: light;
+  font-family: Inter, system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, Consolas, monospace;
+  --surface: #e8ecf3;
+  --shadow-dark: #c7ceda;
+  --shadow-light: #ffffff;
+  --text: #313b50;
+  --muted: #606b7e;
+  --accent: #6651b5;
+  --accent-hover: #58449e;
+  --error: #b23d50;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  display: grid;
+  min-height: 100vh;
+  min-height: 100svh;
+  place-items: center;
+  margin: 0;
+  padding: clamp(1rem, 4vw, 3rem);
+  background: var(--surface);
+  color: var(--text);
+}
+
